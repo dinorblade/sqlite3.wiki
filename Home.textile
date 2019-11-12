@@ -7,6 +7,8 @@ membuat table
 create table employees(
 'id' int, 'nama' text
 )
+
+membuat primery key
 CREATE TABLE table_name(
    'column_1' INTEGER NOT NULL PRIMARY KEY
 );
