@@ -1,14 +1,14 @@
-Welcome to the sqlite3 wiki!<b><b>
+Welcome to the sqlite3 wiki!<br><br>
 
-membuat database<b>
+membuat database<br>
 sqlite3 dinor
 
-membuat table<b>
+membuat table<br>
 create table employees(
 'id' int, 'nama' text
 )
 
-membuat primery key<b>
+membuat primery key<br>
 CREATE TABLE table_name(
 'column_1' INTEGER NOT NULL PRIMARY KEY
 );
