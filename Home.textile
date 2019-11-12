@@ -1,7 +1,7 @@
 Welcome to the sqlite3 wiki!
 
-**buat database
+membuat database
 sqlite3 dinor
 
-**buat table
+membuat table
 create table employees('id' int, 'nama' text)
