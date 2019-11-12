@@ -1,4 +1,4 @@
-Welcome to the sqlite3 wiki!
+Welcome to the sqlite3 wiki!<b><b>
 
 membuat database<b>
 sqlite3 dinor
