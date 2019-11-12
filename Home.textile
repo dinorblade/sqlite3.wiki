@@ -4,4 +4,9 @@ membuat database
 sqlite3 dinor
 
 membuat table
-create table employees('id' int, 'nama' text)
+create table employees(
+'id' int, 'nama' text
+)
+CREATE TABLE table_name(
+   'column_1' INTEGER NOT NULL PRIMARY KEY
+);
